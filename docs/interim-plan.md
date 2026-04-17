@@ -103,7 +103,7 @@ messages.unshift({ role: 'system', content: systemPrompt });
 中间版本：
 ```env
 AI_PROVIDER=volcengine
-ARK_API_KEY=ab73d156-b687-4fbf-b896-ed7f085acefc
+ARK_API_KEY=your_ark_api_key
 ARK_MODEL=doubao-seed-2-0-lite-260215
 ARK_BASE_URL=https://ark.cn-beijing.volces.com/api/v3
 ```
